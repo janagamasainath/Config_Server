@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: CONFIG_SERVER
+  cloud:
+    config:
+      server:
+        git:
+          uri: "https://github.com/janagamasainath/Config_Server/tree/feature/sai_test"
+server:
+  port: 9196
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+    register-with-eureka: true
+    fetch-registry: true
+  instance:
+    hostname: localhost
